@@ -24,9 +24,9 @@ Use the following command to start motionEye inside a Docker container. You don'
         --detach=true \
         ccrisan/motioneye:master-amd64
 
-Add additional port mappings with the `-p` parameter if you want to use the streaming feature of motion: `-p 8765:8765 8081:8081`; for cameras added, numbering of ports used for streaming starts from 8081 (second camera will use port 8082, etc). Ports used for streaming can be later changed in motionEye (Advanced Settings -> Video Streaming -> Streaming Port) but should always match the ones that are being exposed from Docker.
+Add additional port mappings with the `-p` parameter if you want to use the streaming feature of motion: `-p 8765:8765 -p 8081:8081`; for cameras added, numbering of ports used for streaming starts from 8081 (second camera will use port 8082, etc). Ports used for streaming can be later changed in motionEye (Advanced Settings -> Video Streaming -> Streaming Port) but should always match the ones that are being exposed from Docker.
 
-If using additional services that make use of ports in the 808x range, then default mapping can be edited to avoid conflicting by mapping higher range port numbers that are not in use by other services (i.e., `-p 8765:8765 58081:8081 58082:8082`)
+If using additional services that make use of ports in the 808x range, then default mapping can be edited to avoid conflicting by mapping higher range port numbers that are not in use by other services (i.e., `-p 8765:8765 -p 58081:8081 -p 58082:8082`)
 
 Change the two bind paths `/etc/motioneye` and `/var/lib/motioneye` according to your needs. The first contains the configuration files for motionEye and the second will be used as file storage for still images and movies. The bound file `/etc/localtime` is necessary for a proper timezone configuration inside the container using the timezone of the host.
 
