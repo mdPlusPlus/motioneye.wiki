@@ -15,32 +15,27 @@
 
         pacman -S python2-pip base-devel mime-types curl
 
-3. Install `motion` from AUR:
-
-        git clone https://aur.archlinux.org/motion.git
-        cd motion && makepkg -is
-
-4. Install `motioneye`, which will automatically pull Python dependencies (`tornado`, `jinja2`, `pillow` and `pycurl`):
+3. Install `motioneye`, which will automatically pull Python dependencies (`tornado`, `jinja2`, `pillow` and `pycurl`):
 
         pip2 install motioneye
 
-5. Prepare the configuration directory:
+4. Prepare the configuration directory:
 
         mkdir -p /etc/motioneye
         cp /usr/share/motioneye/extra/motioneye.conf.sample /etc/motioneye/motioneye.conf
 
-6. Prepare the media directory:
+5. Prepare the media directory:
 
         mkdir -p /var/lib/motioneye
 
-7. Add an init script, configure it to run at startup and start the `motionEye` server:
+6. Add an init script, configure it to run at startup and start the `motionEye` server:
 
         cp /usr/share/motioneye/extra/motioneye.systemd-unit /etc/systemd/system/motioneye.service
         systemctl daemon-reload
         systemctl enable motioneye
         systemctl start motioneye
 
-8. To upgrade to the newest version of motionEye, just issue:
+7. To upgrade to the newest version of motionEye, just issue:
 
         pip2 install motioneye --upgrade
         systemctl restart motioneye
