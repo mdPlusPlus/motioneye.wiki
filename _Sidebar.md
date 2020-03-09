@@ -1,10 +1,10 @@
-[Home](https://github.com/ccrisan/motioneye/wiki)
+#### [Home](https://github.com/ccrisan/motioneye/wiki)
 
-[[Features|Features]]
+#### [[Features|Features]]
 
-[[Screenshots|Screenshots]]
+#### [[Screenshots|Screenshots]]
 
-[[Installation|Installation]]
+#### [[Installation|Installation]]
  * [[Install On Debian|Install-On-Debian]]
  * [[Install On Ubuntu|Install-On-Ubuntu]]
  * [[Install On Raspbian|Install-On-Raspbian]]
@@ -14,14 +14,13 @@
  * [[Install In Docker|Install-in-Docker]]
  * [[Manual Installation|Manual-Download-And-Installation]]
 
-[[Configuration|Configuration]]
-
+#### [[Configuration|Configuration]]
  * [[Configuration File|Configuration-File]]
  * [[Running Behind Nginx|Running-Behind-Nginx]]
  * [[Running As Normal User|Running-As-Normal-User]]
  * [[Action Buttons|Action-Buttons]]
  * [[Monitoring Commands|Monitoring-Commands]]
 
-[[Troubleshooting|Troubleshooting]]
+#### [[Troubleshooting|Troubleshooting]]
 
-[[Report Motion Issue|Report-Motion-Issue]]
+#### [[Report Motion Issue|Report-Motion-Issue]]
