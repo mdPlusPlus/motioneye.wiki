@@ -27,7 +27,8 @@ motionEye releases are uploaded to [PyPI](https://pypi.python.org/pypi/motioneye
 Choose one of the following specific install instructions. When you're done, you may want to come back here and read on to find out how to access the frontend or how to update your motionEye.
 
 * [[Install On Debian|Install-On-Debian]]
-* [[Install On Ubuntu|Install-On-Ubuntu]]
+* [[Install On Ubuntu (19.10 or Earlier)|Install-On-Ubuntu-(19.10-or-Earlier)]]
+* [[Install On Ubuntu (20.04 or Newer)|Install-On-Ubuntu-(20.04-or-Newer)]]
 * [[Install On Raspbian|Install-On-Raspbian]]
 * [[Install On Fedora|Install-On-Fedora]]
 * [[Install On Arch|Install-On-Arch]]
