@@ -6,7 +6,6 @@
 
 #### [[Installation|Installation]]
  * [[Install On Debian|Install-On-Debian]]
- * [[Install On Ubuntu|Install-On-Ubuntu]]
  * [[Install On Ubuntu (19.10 or Earlier)|(Install-On-Ubuntu-(19.10-or-Earlier)]]
  * [[Install On Ubuntu (20.04 or Newer)|(Install-On-Ubuntu-(20.04-or-Newer)]]
  * [[Install On Raspbian|Install-On-Raspbian]]
