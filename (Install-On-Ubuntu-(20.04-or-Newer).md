@@ -15,9 +15,9 @@
         reboot
 
 
-3. Install the python 2.7 and pip2:
+3. Install the python 2.7 and pip2: (enter as separate lines, do not copy/paste as a group) 
 
-        apt-get install python2
+        apt-get install python2 -y
         curl https://bootstrap.pypa.io/get-pip.py --output get-pip.py
         python2 get-pip.py
 
