@@ -24,6 +24,8 @@ Use the following command to start motionEye inside a Docker container. You don'
         --detach=true \
         ccrisan/motioneye:master-amd64
 
+Change the last line to: ccrisan/motioneye:master-armhf if running on any ARM Processor based system.
+
 Add additional port mappings with the `-p` parameter if you want to use the streaming feature of motion: `-p 8765:8765 -p 8081:8081`; for cameras added, numbering of ports used for streaming starts from 8081 (second camera will use port 8082, etc). Ports used for streaming can be later changed in motionEye (Video Streaming -> Streaming Port) but should always match the ones that are being exposed from Docker.
 
 If using additional services that make use of ports in the 808x range, then default mapping can be edited to avoid conflicting by mapping higher range port numbers that are not in use by other services (i.e., `-p 8765:8765 -p 58081:8081 -p 58082:8082`)
