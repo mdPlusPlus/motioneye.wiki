@@ -1,5 +1,4 @@
 ## Configuration File
-     [[Configuration File|Configuration-File]]
 
 ## Running Behind Nginx
 
