@@ -22,7 +22,7 @@
         python2 get-pip.py
 
 
-4. Install all prerequisites:
+4. Install all prerequisites: (enter as separate lines, do not copy/paste as a group)
 
         apt-get install libffi-dev libzbar-dev libzbar0 -y
         apt-get install python2-dev libssl-dev libcurl4-openssl-dev libjpeg-dev -y
