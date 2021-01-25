@@ -18,14 +18,13 @@
 3. Install the python 2.7 and pip2: (enter as separate lines, do not copy/paste as a group) 
 
         apt-get install python2 -y
-        curl https://bootstrap.pypa.io/get-pip.py --output get-pip.py
+        curl https://bootstrap.pypa.io/2.7/get-pip.py --output get-pip.py
         python2 get-pip.py
 
 
 4. Install all prerequisites:
 
         apt-get install libffi-dev libzbar-dev libzbar0 -y
-        apt-get install motion ffmpeg v4l-utils -y
         apt-get install python2-dev libssl-dev libcurl4-openssl-dev libjpeg-dev -y
         apt-get install python-pil -y
 
