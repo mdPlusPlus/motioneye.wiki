@@ -4,7 +4,7 @@
 * All commands require *root*; use `sudo` before each command or become root using `sudo -i`.
 
 ### Instructions
-1. Install Ubuntu 20.04 or newer image (Desktop or Server, 32bit or 64bit) and update.
+1. Install Ubuntu 19.10 or newer image (Desktop or Server, 32bit or 64bit) and update.
 
         apt-get update && apt-get upgrade -y
 
