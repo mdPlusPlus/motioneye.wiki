@@ -3,9 +3,10 @@
 * These instructions apply to Ubuntu distributions. They may work for other Ubuntu derivatives (such as *Linux Mint*) but they haven't been tested.
 * All commands require *root*; use `sudo` before each command or become root using `sudo -i`.
 * Instruction sequence confirmed as of 1 March 2021, Python 2.7 and pip2 install confirmed.
+* If doing a Fresh Install of 19.10 or older, you may need to update the repository source(s) from http://us.archive... (or similar) to http://old-releases... as the old repositories no longer work.
 
 ### Instructions
-1. Install Ubuntu 19.10 or newer image (Desktop or Server, 32bit or 64bit) and update.
+1. Install Ubuntu 19.10 or older image (Desktop or Server, 32bit or 64bit) and update.
 
         apt-get update && apt-get upgrade -y
 
