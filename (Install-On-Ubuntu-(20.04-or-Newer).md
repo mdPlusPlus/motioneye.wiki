@@ -2,6 +2,7 @@
 * Read the general [[Installation|Installation]] page first.
 * These instructions apply to Ubuntu distributions. They may work for other Ubuntu derivatives (such as *Linux Mint*) but they haven't been tested.
 * All commands require *root*; use `sudo` before each command or become root using `sudo -i`.
+* Install instructions confirmed as of 3/3/2021.
 
 ### Instructions
 1. Update and Upgrade fresh install of Ubuntu 20.04 or newer.
