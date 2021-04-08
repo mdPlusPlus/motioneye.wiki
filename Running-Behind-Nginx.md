@@ -7,7 +7,7 @@
 
 ### Sample Virtual Host
 
-Here's the content of a sample virtual host file that normally goes to `/etc/nginx/sites-avaiable/motioneye.example.com`:
+Here's the content of a sample virtual host file that normally goes to `/etc/nginx/sites-available/motioneye.example.com`:
 
     server {
         listen 80;
