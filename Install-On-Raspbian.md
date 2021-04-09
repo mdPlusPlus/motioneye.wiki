@@ -26,7 +26,7 @@
 
         pip install motioneye
 
-    ****note:** If `pillow` installation fails (hangs and ends at 99%), <br>     you can install it from official repos using `apt-get install python-pil` <br>     and rerun `pip install motioneye`.**
+    ****note:** If `pillow` installation fails (hangs and ends at 99%), <br>     you can install it from official repos using <br>     `apt-get install python-pil` <br>     and rerun <br>      `pip install motioneye`.**
 
 5. Prepare the configuration directory:
 
