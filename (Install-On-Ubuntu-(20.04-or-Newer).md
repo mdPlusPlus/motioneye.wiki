@@ -21,9 +21,9 @@
         apt-get install python2 -y
         curl https://bootstrap.pypa.io/pip/2.7/get-pip.py --output get-pip.py
         python2 get-pip.py
-        You will receive a warning that python 2.7 and pip2 are outdated and will not be updated 
-        This is normal and to be expected, as Python 2.7 is beyond EOL, as is pip2. 
-        When motionEye is updated to Python3, these messages will go away.
+          There will be a warning that python 2.7 and pip2 are outdated and will not be updated
+          This is normal and to be expected, as Python 2.7 is beyond EOL, as is pip2.
+          When motionEye is updated to Python3, these messages will go away.
 
 4. Install all prerequisites: (enter as separate lines, do not copy/paste as a group)
 
