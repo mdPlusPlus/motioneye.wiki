@@ -21,6 +21,7 @@
  * [[Running As Normal User|Running-As-Normal-User]]
  * [[Action Buttons|Action-Buttons]]
  * [[Monitoring Commands|Monitoring-Commands]]
+ * [Working Schedule](https://github.com/ccrisan/motioneyeos/wiki/Set-up-a-working-schedule)
 
 #### [[Troubleshooting|Troubleshooting]]
 
