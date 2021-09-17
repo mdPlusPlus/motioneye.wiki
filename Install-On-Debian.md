@@ -15,6 +15,8 @@
 2. Install `motion`, `ffmpeg` and `v4l-utils`:
 
         apt-get install motion ffmpeg v4l-utils
+        systemctl stop motion
+        systemctl disable motion
 
     **note**: Precompiled binaries of motion can be found [here](https://github.com/Motion-Project/motion/releases/), if you're not happy with what you find in the official Debian repos.
 
