@@ -14,7 +14,7 @@
 
 2. Install `motion`, `ffmpeg` and `v4l-utils`:
 
-        apt-get install motion ffmpeg v4l-utils
+        apt-get install motion ffmpeg v4l-utils -y
         systemctl stop motion
         systemctl disable motion
 
