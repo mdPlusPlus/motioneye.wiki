@@ -2,7 +2,7 @@
 * Read the general [[Installation|Installation]] page first.
 * These instructions apply to Debian and Debian-based distributions. For [[Ubuntu|Install-On-Ubuntu]] and [[Raspbian|Install-On-Raspbian]] however, you should check out their specific instructions.
 * All commands require *root*; use `sudo` before each command or become root using `su -`.
-* Install instructions confirmed as of 3/3/2021
+* Install instructions confirmed as of 26 Sep 2021 on Debian 10 (Buster).
 
 ### Instructions
 1. **Skip this step for Debian 9 or newer**. For older Debian versions, you'll need to add the following repo to your apt sources, replacing [name] with `wheezy` (Debian 7) or `jessie` (Debian 8). This is required for `ffmpeg`:
