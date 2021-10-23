@@ -3,8 +3,8 @@
 * These instructions apply only to an up-to-date Raspbian Stretch.
 * All commands require *root*; use `sudo` before each command or become root using `sudo -i`.
 * If you want to use the CSI camera module for the Raspberry PI, make sure you have enabled it in `raspi-config`.
-* Installation instructions confirmed on RaspberryPiOS 20210111 Lite, on 03/03/2021
-* Installation instructions confirmed on RaspberryPiOS 20210304 Full Desktop, on 05/18/2021
+* Installation instructions confirmed on RaspberryPiOS 20210507 Lite, on 10/23/2021
+* Installation instructions confirmed on RaspberryPiOS 20210507 Full Desktop, on 10/23/2021
 
 ### Instructions
 
@@ -27,7 +27,7 @@
 
         pip install motioneye
 
-    ****note:** If `pillow` installation fails (hangs and ends at 99%), <br>     you can install it from official repos using <br>     `apt-get install python-pil` <br>     and rerun <br>      `pip install motioneye`.**
+    ****note:** If `pillow` installation fails (hangs and ends at 99%), <br>     you can install it from official repos using <br>     `apt-get install python-pil -y` <br>     and rerun <br>      `pip install motioneye`.**
 
 5. Prepare the configuration directory:
 
