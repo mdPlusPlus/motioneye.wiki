@@ -6,7 +6,7 @@
 
 #### [[Installation|Installation]]
  * [[Install On Debian|Install-On-Debian]]
- * [Install on Debian 11 Buster](Install-On-Debian-11-Buster.md)
+ * [Install on Debian 11 Buster](Install-on-Debian-11-Buster.md)
  * [[Install On Ubuntu (19.10 or Earlier)|(Install-On-Ubuntu-(19.10-or-Earlier)]]
  * [[Install On Ubuntu (20.04 or Newer)|(Install-On-Ubuntu-(20.04-or-Newer)]]
  * [[Install On Raspbian|Install-On-Raspbian]]
