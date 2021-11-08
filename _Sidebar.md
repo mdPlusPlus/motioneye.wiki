@@ -9,7 +9,7 @@
  * [Install on Debian 11 (Bullseye)](Install-on-Debian-11-(Bullseye))
  * [[Install On Ubuntu (19.10 or Earlier)|(Install-On-Ubuntu-(19.10-or-Earlier)]]
  * [[Install On Ubuntu (20.04 or Newer)|(Install-On-Ubuntu-(20.04-or-Newer)]]
- * [[Install On Raspbian Buster or earlier|Install-On-Raspbian-or-earlier]]
+ * [[Install On Raspbian Buster|Install-On-Raspbian]]
  * [[Install on Raspbian Bullseye|Install-on-Raspbian-Bullseye]]
  * [[Install On Fedora|Install-On-Fedora]]
  * [[Install On Arch|Install-On-Arch]]
