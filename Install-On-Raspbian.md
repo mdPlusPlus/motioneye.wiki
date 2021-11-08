@@ -1,6 +1,6 @@
 ### Before Proceeding
 * Read the general [[Installation|Installation]] page first.
-* These instructions apply only to an up-to-date Raspbian Stretch.
+* These instructions apply only to an up-to-date Raspbian Buster or older.
 * All commands require *root*; use `sudo` before each command or become root using `sudo -i`.
 * If you want to use the CSI camera module for the Raspberry PI, make sure you have enabled it in `raspi-config`.
 * Installation instructions confirmed on RaspberryPiOS 20210507 Lite (Buster), on 10/23/2021
