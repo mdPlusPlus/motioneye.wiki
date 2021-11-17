@@ -1,6 +1,10 @@
 ### Before Proceeding
 * Read the general [[Installation|Installation]] page first.
 * These instructions apply only to an up-to-date Raspbian Bullseye.
+* Due to changes in Bullseye (specifically changing from raspivid to libcamera) if you are 
+  using an MMAL / CSI ribbon cable camera, and it doesn't work, please use RaspberryPiOS
+  Buster and the Buster install instructions. These changes do not affect USB or Network cameras.
+  These instructions will be updated when RPiFoundation updates Bullseye. (17 Nov 2021)
 * All commands require *root*; use `sudo` before each command or become root using `sudo -i`.
 * If you want to use the CSI camera module for the Raspberry PI, make sure you have enabled it in `raspi-config`.
 * Installation instructions confirmed on RaspberryPiOS 20211030 Lite, on 8 Nov 2021 (Bullseye)
