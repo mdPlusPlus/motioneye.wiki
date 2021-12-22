@@ -16,7 +16,7 @@
 
 2. Install the python 2.7 and pip2: (enter as separate lines, do not copy/paste as a group)
 
-        apt-get install python2 -y
+        apt-get install python2 curl -y
         curl https://bootstrap.pypa.io/pip/2.7/get-pip.py --output get-pip.py
         python2 get-pip.py
 
@@ -26,7 +26,7 @@
 
 3. Install the dependencies from the repositories:
 
-        apt-get install python-dev-is-python2 python-setuptools curl libssl-dev libcurl4-openssl-dev libjpeg-dev zlib1g-dev libffi-dev libzbar-dev libzbar0 -y
+        apt-get install python-dev-is-python2 python-setuptools libssl-dev libcurl4-openssl-dev libjpeg-dev zlib1g-dev libffi-dev libzbar-dev libzbar0 -y
 
     **note**: Python 2.7 is required.
 
