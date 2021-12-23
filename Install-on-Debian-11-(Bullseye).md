@@ -2,7 +2,7 @@
 * Read the general [[Installation|Installation]] page first.
 * These instructions apply to Debian and Debian-based distributions. For [[Ubuntu|Install-On-Ubuntu]] and [[Raspbian|Install-On-Raspbian]] however, you should check out their specific instructions.
 * All commands require *root*; use `sudo` before each command or become root using `su -`.
-* Install instructions confirmed as of 2 Nov 2021 on Debian 11 (Bullseye).
+* Install instructions confirmed as of 22 Dec 2021 on Debian 11 (Bullseye).
 
 ### Instructions
 
