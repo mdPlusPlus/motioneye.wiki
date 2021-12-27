@@ -2,7 +2,7 @@
 
 * Read the general [[Installation|Installation]] page first.
 * These instructions apply to Arch Linux. They may work for other Arch-based distributions but the procedure hasn't been tested.
-* All commands require *root*; use `sudo` before each command or become root using `sudo -i`.
+* All commands require *root*; use `sudo` before each command or become root using `su -i`.
 * On a Raspberry Pi, you might need to add `/opt/vc/bin` to your `PATH`, in e.g. `/etc/environment`.
 * Tested with archlinux-2021.12.01-x86_64.iso install in VBox Guest (4CPU, 4GB, 48GB) 27 Dec 2021
 
