@@ -1,7 +1,7 @@
 ### Requirements ###
 
 * a machine running a recent Linux distro
-* python 2.7
+* python 2.7 & pip2
 * tornado 3.1+
 * jinja2
 * PIL or pillow
@@ -22,7 +22,11 @@ motionEye releases are uploaded to [PyPI](https://pypi.python.org/pypi/motioneye
 
 **note 2**: On systems where Python3 is the default Python interpreter, you should use the `pip2` command instead of `pip`.
 
-**note 3**: If you are configuring a motionEye system that will only act as a hub for other motionEye-based cameras (i.e. no locally connected cameras and no IP cameras), you can skip installing `motion`, `ffmpeg` and `v4l-utils`.
+**note 3**: pip2 is no longer installed from your distro's repositories. The latest version can be installed using the following instructions:
+          curl https://bootstrap.pypa.io/pip/2.7/get-pip.py --output get-pip.py
+          python2 get-pip.py
+
+**note 4**: If you are configuring a motionEye system that will only act as a hub for other motionEye-based cameras (i.e. no locally connected cameras and no IP cameras), you can skip installing `motion`, `ffmpeg` and `v4l-utils`.
 
 Choose one of the following specific install instructions. When you're done, you may want to come back here and read on to find out how to access the frontend or how to update your motionEye.
 
