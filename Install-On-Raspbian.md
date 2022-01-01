@@ -5,6 +5,7 @@
 * If you want to use the CSI camera module for the Raspberry PI, make sure you have enabled it in `raspi-config`.
 * Installation instructions confirmed on RaspberryPiOS 20210507 Lite (Buster), on 10/23/2021
 * Installation instructions confirmed on RaspberryPiOS 20210507 Full Desktop (Buster), on 10/23/2021
+* Installation instructions confirmed on RaspberryPiOS 20211202 Lite (Buster Legacy) on 01 Jan 2022
 
 ### Instructions
 
