@@ -7,7 +7,7 @@
   These instructions will be updated when RPiFoundation updates Bullseye. (17 Nov 2021)
 * All commands require *root*; use `sudo` before each command or become root using `sudo -i`.
 * If you want to use the CSI camera module for the Raspberry PI, make sure you have enabled it in `raspi-config`.
-* Installation instructions confirmed on RaspberryPiOS 20211030 Lite, on 8 Nov 2021 (Bullseye)
+* Installation instructions confirmed on RaspberryPiOS 20211030 Lite, on 2 Jan 2022 (Bullseye)
 * Installation instructions confirmed on RaspberryPiOS 20211030 Full Desktop, on 8 Nov 2021 (Bullseye)
 
 ### Instructions
