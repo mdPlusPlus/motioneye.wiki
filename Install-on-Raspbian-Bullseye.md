@@ -8,7 +8,7 @@
 * All commands require *root*; use `sudo` before each command or become root using `sudo -i`.
 * If you want to use the CSI camera module for the Raspberry PI, make sure you have enabled it in `raspi-config`.
 * Installation instructions confirmed on RaspberryPiOS 20211030 Lite, on 2 Jan 2022 (Bullseye)
-* Installation instructions confirmed on RaspberryPiOS 20211030 Full Desktop, on 8 Nov 2021 (Bullseye)
+* Installation instructions confirmed on RaspberryPiOS 20211030 Desktop, on 23 Jan 2022 (Bullseye)
 
 ### Instructions
 
@@ -38,9 +38,9 @@
 
 4. Install `motioneye`, which will automatically pull Python dependencies (`tornado`, `jinja2`, `pillow` and `pycurl`):
 
-        pip install motioneye
+        pip2 install motioneye
 
-    ****note:** If `pillow` installation fails (hangs and ends at 99%), <br>     you can install it from official repos using <br>     `apt-get install python-pil -y` <br>     and rerun <br>      `pip install motioneye`.**
+    ****note:** If `pillow` installation fails (hangs and ends at 99%), <br>     you can install it from official repos using <br>     `apt-get install python-pil -y` <br>     and rerun <br>      `pip2 install motioneye`.**
 
 5. Prepare the configuration directory:
 
