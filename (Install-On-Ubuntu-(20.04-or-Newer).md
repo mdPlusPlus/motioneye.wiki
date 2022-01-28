@@ -1,8 +1,8 @@
 ### Before Proceeding
 * Read the general [[Installation|Installation]] page first.
-* These instructions apply to Ubuntu distributions. They may work for other Ubuntu derivatives (such as *Linux Mint*) but they haven't been tested.
+* These instructions apply to Ubuntu LTS distributions (20.04). They may work for other Ubuntu distributions (20.10 *EOL*, 21.04 *EOL* , 21.10 EOL July 2022) and derivatives (such as *Linux Mint*) but they may not have been tested.
 * All commands require *root*; use `sudo` before each command or become root using `sudo -i`.
-* Install instructions confirmed as of 12 Dec 2021. get-pip.py location correct as of 27 Mar 2021.
+* Install instructions confirmed as of 28 Jan 2022. get-pip.py location correct as of 28 Jan 2022.
 
 ### Instructions
 1. Update and Upgrade fresh install of Ubuntu 20.04 or newer.
@@ -10,7 +10,7 @@
         apt update && sudo apt upgrade -y
 
 
-2. Install `ssh`, `curl', `motion`, `ffmpeg` and `v4l-utils`:
+2. Install `ssh`, `curl`, `motion`, `ffmpeg` and `v4l-utils`:
 
         apt-get install ssh curl motion ffmpeg v4l-utils -y
         reboot
@@ -29,13 +29,10 @@
 
         apt-get install libffi-dev libzbar-dev libzbar0 -y
         apt-get install python2-dev libssl-dev libcurl4-openssl-dev libjpeg-dev -y
-        apt-get install python-pil -y
-
 
 5. Install `motioneye`, which will automatically pull Python dependencies (`tornado`, `jinja2`, `pillow` and `pycurl`):
 
         pip2 install motioneye
-
 
 6. Prepare the configuration directory:
 
@@ -45,7 +42,6 @@
 7. Prepare the media directory:
 
         mkdir -p /var/lib/motioneye
-
 
 8. Add an init script, configure it to run at startup and start the `motionEye` server:
 
