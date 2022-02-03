@@ -23,7 +23,9 @@
 
         wget https://github.com/Motion-Project/motion/releases/download/release-4.3.2/pi_buster_motion_4.3.2-1_armhf.deb 
         dpkg -i pi_buster_motion_4.3.2-1_armhf.deb 
-
+    
+    Use https://github.com/Motion-Project/motion/releases/download/release-4.3.2/buster_motion_4.3.2-1_arm64.deb<br>
+for 64 Bit OS <br>
     Disable motion service, motionEye controls motion
       
         systemctl stop motion
