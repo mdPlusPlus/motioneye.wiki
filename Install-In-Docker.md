@@ -94,71 +94,71 @@ If you would contribute or test your development, update the code, and rebuild t
 New contents for the extra/Dockerfile for amd64:
 - - - - -
 
-FROM debian:buster-slim
-LABEL maintainer="Marcus Klein <himself@kleini.org>"
+FROM debian:buster-slim<br>
+LABEL maintainer="Marcus Klein <himself@kleini.org>"<br>
 
-ARG BUILD_DATE
-ARG VCS_REF
-LABEL org.label-schema.build-date=$BUILD_DATE \
-    org.label-schema.docker.dockerfile="extra/Dockerfile" \
-    org.label-schema.license="GPLv3" \
-    org.label-schema.name="motioneye" \
-    org.label-schema.url="https://github.com/ccrisan/motioneye/wiki" \
-    org.label-schema.vcs-ref=$VCS_REF \
-    org.label-schema.vcs-type="Git" \
-    org.label-schema.vcs-url="https://github.com/ccrisan/motioneye.git"
+ARG BUILD_DATE <br>
+ARG VCS_REF <br>
+LABEL org.label-schema.build-date=$BUILD_DATE \\ <br>
+    org.label-schema.docker.dockerfile="extra/Dockerfile" \\ <br>
+    org.label-schema.license="GPLv3" \\ <br>
+    org.label-schema.name="motioneye" \\ <br>
+    org.label-schema.url="https://github.com/ccrisan/motioneye/wiki" \\ <br>
+    org.label-schema.vcs-ref=$VCS_REF \\ <br>
+    org.label-schema.vcs-type="Git" \\ <br>
+    org.label-schema.vcs-url="https://github.com/ccrisan/motioneye.git" <br>
 
-# By default, run as root.
-ARG RUN_UID=0
-ARG RUN_GID=0
+\# By default, run as root. <br>
+ARG RUN_UID=0 <br>
+ARG RUN_GID=0 <br>
 
-COPY . /tmp/motioneye
-ADD https://github.com/Motion-Project/motion/releases/download/release-4.3.2/buster_motion_4.3.2-1_amd64.deb ./motion.deb
+COPY . /tmp/motioneye <br>
+ADD https://github.com/Motion-Project/motion/releases/download/release-4.3.2/buster_motion_4.3.2-1_amd64.deb ./motion.deb <br>
 
-RUN echo "deb http://snapshot.debian.org/archive/debian/$(date +%Y%m%d) buster contrib non-free" >>/etc/apt/sources.list && \
-    apt-get update && \
-    DEBIAN_FRONTEND="noninteractive" apt-get -t buster --yes --option Dpkg::Options::="--force-confnew" --no-install-recommends install \
-      curl \
-      ffmpeg \
-      libmicrohttpd12 \
-      libpq5 \
-      lsb-release \
-      mosquitto-clients \
-      python-jinja2 \
-      python-pil \
-      python-pip \
-      python-pip-whl \
-      python-pycurl \
-      python-setuptools \
-      python-tornado \
-      python-tz \
-      python-wheel \
-      v4l-utils \
-      ./motion.deb \
-      default-libmysqlclient-dev && \
-    # Change uid/gid of user/group motion to match our desired IDs.  This will
-    # make it easier to use execute motion as our desired user later.
-    sed -i -e "s/^\(motion:[^:]*\):[0-9]*:[0-9]*:\(.*\)/\1:${RUN_UID}:${RUN_GID}:\2/" /etc/passwd && \
-    sed -i -e "s/^\(motion:[^:]*\):[0-9]*:\(.*\)/\1:${RUN_GID}:\2/" /etc/group && \
-    pip install /tmp/motioneye && \
-    # Cleanup
-    rm -rf /tmp/motioneye && \
-    apt-get purge --yes python-setuptools python-wheel && \
-    apt-get autoremove --yes && \
-    apt-get --yes clean && rm -rf /var/lib/apt/lists/* && rm -f /var/cache/apt/*.bin
+RUN echo "deb http://snapshot.debian.org/archive/debian/$(date +%Y%m%d) buster contrib non-free" >>/etc/apt/sources.list && \\<br>
+    apt-get update && \\ <br>
+    DEBIAN_FRONTEND="noninteractive" apt-get -t buster --yes --option Dpkg::Options::="--force-confnew" --no-install-recommends install \\ <br>
+      curl \\ <br>
+      ffmpeg \\ <br>
+      libmicrohttpd12 \\ <br>
+      libpq5 \\ <br>
+      lsb-release \\ <br>
+      mosquitto-clients \\ <br>
+      python-jinja2 \\ <br>
+      python-pil \\ <br>
+      python-pip \\ <br>
+      python-pip-whl \\ <br>
+      python-pycurl \\ <br>
+      python-setuptools \\ <br>
+      python-tornado \\ <br>
+      python-tz \\ <br>
+      python-wheel \\ <br>
+      v4l-utils \\ <br>
+      ./motion.deb \\ <br>
+      default-libmysqlclient-dev && \\ <br>
+    \# Change uid/gid of user/group motion to match our desired IDs.  This will <br>
+    \# make it easier to use execute motion as our desired user later. <br>
+    sed -i -e "s/^\\(motion:[^:]*\\):[0-9]*:[0-9]*:\\(.*\\)/\\1:${RUN_UID}:${RUN_GID}:\\2/" /etc/passwd && \\ <br>
+    sed -i -e "s/^\\(motion:[^:]*\\):[0-9]*:\\(.*\\)/\\1:${RUN_GID}:\\2/" /etc/group && \\ <br>
+    pip install /tmp/motioneye && \\ <br>
+    \# Cleanup <br>
+    rm -rf /tmp/motioneye && \\ <br>
+    apt-get purge --yes python-setuptools python-wheel && \\ <br>
+    apt-get autoremove --yes && \\ <br>
+    apt-get --yes clean && rm -rf /var/lib/apt/lists/* && rm -f /var/cache/apt/*.bin <br>
 
-ADD extra/motioneye.conf.sample /usr/share/motioneye/extra/
+ADD extra/motioneye.conf.sample /usr/share/motioneye/extra/ <br>
 
-# R/W needed for motioneye to update configurations
-VOLUME /etc/motioneye
+\# R/W needed for motioneye to update configurations<br>
+VOLUME /etc/motioneye <br>
 
-# Video & images
-VOLUME /var/lib/motioneye
+\# Video & images <br>
+VOLUME /var/lib/motioneye <br>
 
-CMD test -e /etc/motioneye/motioneye.conf || \
-    cp /usr/share/motioneye/extra/motioneye.conf.sample /etc/motioneye/motioneye.conf ; \
-    # We need to chown at startup time since volumes are mounted as root. This is fugly.
-    chown motion:motion /var/run /var/log /etc/motioneye /var/lib/motioneye /usr/share/motioneye/extra ; \
-    su -g motion motion -s /bin/bash -c "/usr/local/bin/meyectl startserver -c /etc/motioneye/motioneye.conf"
+CMD test -e /etc/motioneye/motioneye.conf || \\ <br>
+    cp /usr/share/motioneye/extra/motioneye.conf.sample /etc/motioneye/motioneye.conf ; \\ <br>
+    \# We need to chown at startup time since volumes are mounted as root. This is fugly. <br>
+    chown motion:motion /var/run /var/log /etc/motioneye /var/lib/motioneye /usr/share/motioneye/extra ; \\ <br>
+    su -g motion motion -s /bin/bash -c "/usr/local/bin/meyectl startserver -c /etc/motioneye/motioneye.conf" <br>
 
-EXPOSE 8765
+EXPOSE 8765 <br>
