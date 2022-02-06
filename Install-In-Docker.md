@@ -52,7 +52,7 @@ Second and third options to get the motionEye Docker image start here to build i
 &nbsp; &nbsp; &nbsp; &nbsp; enter project folder<br>
 &nbsp; &nbsp; &nbsp; &nbsp; cd motioneye<br>
 &nbsp; &nbsp; &nbsp; &nbsp; If you want to build the method 3 container, you need to replace the extra/Dockerfile <br>
-&nbsp; &nbsp; &nbsp; &nbsp; with the contents at the [end of this page](https://github.com/ccrisan/motioneye/wiki/Install-In-Docker/_edit#replacement-extradockerfiles). <br>
+&nbsp; &nbsp; &nbsp; &nbsp; with the contents at the [end of this page](https://github.com/ccrisan/motioneye/wiki/Install-In-Docker#replacement-extradockerfiles). <br>
 &nbsp; &nbsp; &nbsp; &nbsp; You would then continue with the instructions here.     
 >       If you would like build docker image from official project
 >        docker build --build-arg VCS_REF=$(git rev-parse HEAD) --build-arg BUILD_DATE=$(date +"%Y-%m-%dT%H:%M:%SZ") \
