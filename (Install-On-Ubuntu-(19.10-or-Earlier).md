@@ -4,6 +4,7 @@
 * All commands require *root*; use `sudo` before each command or become root using `sudo -i`.
 * Instruction sequence confirmed as of 1 March 2021, Python 2.7 and pip2 install confirmed.
 * If doing a Fresh Install of 19.10 or older, you may need to update the repository source(s) from http://us.archive... (or similar) to http://old-releases... as the old repositories no longer work.
+* Update: Confirmed install instructions on Ubuntu 18.04, 26 Feb 2022
 
 ### Instructions
 1. Install Ubuntu 19.10 or older image (Desktop or Server, 32bit or 64bit) and update.
