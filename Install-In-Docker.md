@@ -3,7 +3,7 @@ There are three options to run motionEye in Docker. <br>
 [Method 2](https://github.com/motioneye-project/motioneye/wiki/Install-In-Docker#build-instructions) is a bit more complex creating the image on your own. <br>
 [Method 3](https://github.com/motioneye-project/motioneye/wiki/Install-In-Docker#build-instructions) is just a bit more complex than method 2, but gives you a container with Debian 10, motion 4.3.2-1, and the latest development build of motionEye (0.42.1 with the Privacy Mask enhancement, and others. Currently Method 3 is only working for amd64, but hopefully will be available for Debian 11, and armhf soon.
 
-The `Dockerfile` for the automatically built image and a sample `docker-compose.yml` are both in the `/docker` directory of the project (https://github.com/motioneye-project/motioneye/tree/main/docker) stored.
+The `Dockerfile` for the automatically built image and a sample `docker-compose.yml` are both in the `/docker` directory of the project (https://github.com/motioneye-project/motioneye/tree/dev/docker) stored.
 
 If you like to contribute or testing `motioneye` project, you can use the docker container.
 
